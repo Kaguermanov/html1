@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 80px);
+        gap: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Image gallery</h1>
+
+    <!-- ВАЖНО: добавлен class="gallery" -->
+    <div class="gallery">
+      <img src="https://picsum.photos/80/80?random=1" />
+      <img src="https://picsum.photos/80/80?random=2" />
+      <img src="https://picsum.photos/80/80?random=3" />
+      <img src="https://picsum.photos/80/80?random=4" />
+    </div>
+
+    <p><a href="/">New images</a></p>
+    <p>Random image app by <strong>Your Name</strong></p>
+  </body>
+</html>
